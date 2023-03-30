@@ -1,0 +1,13 @@
+{
+  "name": "webpack-bundle-analyze",
+  "private": true,
+  "scripts": {
+    "build": "webpack --mode production",
+    "analyze": "webpack --mode production --profile --json > stats.json"
+  },
+  "devDependencies": {
+    "webpack": "5.76.3",
+    "webpack-bundle-analyzer": "4.7.0",
+    "webpack-cli": "5.0.1"
+  }
+}
